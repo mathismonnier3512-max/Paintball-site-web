@@ -1,10 +1,65 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <title>Paintball</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- À MODIFIER : titre et description affichés dans Google -->
+  <title>Paintball de la Maugerais</title>
+  <meta name="description" content="Paintball de la Maugerais : formules de 100 à 500 billes dès 20 €, packs EVG et EVJF.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Mon site de paintball</h1>
+  <!-- Les textes et images se changent dans contenu.js -->
+  <header class="entete">
+    <div class="barre">
+      <div class="largeur barre-contenu">
+        <div class="coordonnees" id="coordonnees"></div>
+        <div class="actions" id="actions"></div>
+      </div>
+    </div>
+    <div class="bande-menu">
+      <div class="largeur menu-contenu">
+        <a class="logo" id="logo" href="index.html"></a>
+        <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu" aria-label="Menu principal"></nav>
+        <div class="reseaux" id="reseaux"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="largeur">
+    <section class="bandeau" id="accueil" aria-label="Présentation">
+      <div id="diapos"></div>
+      <div class="points" id="points"></div>
+    </section>
+
+    <section class="offres" id="offres">
+      <div class="offres-tete">
+        <h2 id="titre-offres"></h2>
+        <div class="fleches">
+          <button id="precedent" aria-label="Offres précédentes">&#8249;</button>
+          <button id="suivant" aria-label="Offres suivantes">&#8250;</button>
+        </div>
+      </div>
+      <div class="piste" id="piste"></div>
+    </section>
+
+    <section class="carte" id="carte">
+      <h2 id="titre-carte"></h2>
+      <div class="cadre-carte" id="cadre-carte"></div>
+    </section>
+
+    <section class="evenements" id="evenements"></section>
+  </main>
+
+  <footer class="pied" id="contact">
+    <div class="largeur" id="pied"></div>
+  </footer>
+
+  <script src="contenu.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

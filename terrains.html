@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- À MODIFIER : titre et description affichés dans Google -->
+  <title>Terrains &amp; scénarios | Paintball de la Maugerais</title>
+  <meta name="description" content="Les terrains et les scénarios de jeu du Paintball de la Maugerais.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Les textes et images se changent dans contenu.js -->
+  <header class="entete">
+    <div class="barre">
+      <div class="largeur barre-contenu">
+        <div class="coordonnees" id="coordonnees"></div>
+        <div class="actions" id="actions"></div>
+      </div>
+    </div>
+    <div class="bande-menu">
+      <div class="largeur menu-contenu">
+        <a class="logo" id="logo" href="index.html"></a>
+        <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav id="menu" aria-label="Menu principal"></nav>
+        <div class="reseaux" id="reseaux"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="largeur page-terrains">
+    <h1 id="titre-terrains"></h1>
+    <p class="intro" id="texte-terrains"></p>
+    <section id="terrains"></section>
+    <section>
+      <h2 class="titre-section" id="titre-scenarios"></h2>
+      <div class="scenarios" id="scenarios"></div>
+    </section>
+  </main>
+
+  <footer class="pied" id="contact">
+    <div class="largeur" id="pied"></div>
+  </footer>
+
+  <script src="contenu.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
